@@ -1,10 +1,10 @@
 {
-    "version": "10.0.8",
+    "version": "10.0.13",
     "description": "Karaoke playlist manager/player app used in parties or events.",
     "homepage": "http://karaokes.moe",
     "license": "MIT",
-    "url": "https://mugen.karaokes.moe/downloads/Karaoke%20Mugen-10.0.8-win.zip",
-    "hash": "5c38ff019b2f03c9468888d28d843291e4a29391b6ed1d5df5255622ffd49798",
+    "url": "https://mugen.karaokes.moe/downloads/Karaoke%20Mugen-10.0.13-win.zip",
+    "hash": "7d9f90959a1a56f98048d81adb9d6b73d837a3703af60e2913a3f4f4b53988d4",
     "shortcuts": [
         [
             "Karaoke Mugen.exe",
