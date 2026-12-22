@@ -1,10 +1,10 @@
 {
-    "version": "2026.10.0",
+    "version": "2026.12.0",
     "description": "GTK stack for Windows (GTK 4)",
     "homepage": "https://github.com/wingtk/gvsbuild",
     "license": "GPL-2.0",
-    "url": "https://github.com/wingtk/gvsbuild/releases/download/2026.10.0/GTK4_Gvsbuild_2026.10.0_x64.zip",
-    "hash": "8005b860447e73b10c7f508b1f348e2b6390e01dd61fd5c617b8190a046022fe",
+    "url": "https://github.com/wingtk/gvsbuild/releases/download/2026.12.0/GTK4_Gvsbuild_2026.12.0_x64.zip",
+    "hash": "f79c14dd320d1afd62baf2652d62ee96a589a418b43ed4f3772c70fc9df92610",
     "post_install": [
         "$bin_path = Join-Path $dir \"bin\"",
         "$lib_path = Join-Path $dir \"lib\"",
