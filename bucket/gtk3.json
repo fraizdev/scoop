@@ -1,10 +1,10 @@
 {
-    "version": "2026.10.0",
+    "version": "2026.12.0",
     "description": "GTK stack for Windows (GTK 3)",
     "homepage": "https://github.com/wingtk/gvsbuild",
     "license": "GPL-2.0",
-    "url": "https://github.com/wingtk/gvsbuild/releases/download/2026.10.0/GTK3_Gvsbuild_2026.10.0_x64.zip",
-    "hash": "a96ca8557f22fd1ed9ff0d66e885bf468b95a031f077dea92b9a86ac8bd1e651",
+    "url": "https://github.com/wingtk/gvsbuild/releases/download/2026.12.0/GTK3_Gvsbuild_2026.12.0_x64.zip",
+    "hash": "1539a6210b9b07790087c8075683d4d8d6911cfdee062663e8602e5e2d8f8e36",
     "post_install": [
         "$bin_path = Join-Path $dir \"bin\"",
         "$lib_path = Join-Path $dir \"lib\"",
