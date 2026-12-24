@@ -1,10 +1,10 @@
 {
-    "version": "9.0.3",
+    "version": "9.0.4",
     "description": "A simple disk benchmark software (Shizuku Edition)",
     "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
     "license": "BSD-3-Clause",
-    "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.3/CrystalDiskMark9_0_3Shizuku.zip",
-    "hash": "sha1:a299405c2e19f574663f39691ea309f883dead76",
+    "url": "https://sourceforge.net/projects/crystaldiskmark/files/9.0.4/CrystalDiskMark9_0_4Shizuku.zip",
+    "hash": "sha1:0810f8a95e2ef1e17a04b36176a89617f9c4abb7",
     "pre_install": [
         "$paths = @('64S', '32S')",
         "$paths | ForEach-Object {",
